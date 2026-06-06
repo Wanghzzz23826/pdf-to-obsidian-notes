@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF to Obsidian Notes"
+  short_description: "把 PDF 转成中文 Obsidian 笔记"
+  default_prompt: "Use $pdf-to-obsidian-notes to读取本地 PDF，并创建一份中文结构化 Obsidian Markdown 笔记。"
